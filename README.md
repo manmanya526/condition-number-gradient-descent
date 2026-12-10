@@ -14,7 +14,7 @@
 
 - `t2_condition_number_gd.py`：四组实验的完整可运行源码，不依赖Jupyter。
 - `verify_theory.py`：不联网的理论恒等式与边界单元核验。
-- `t2_results.json`：本机重跑得到的全部原始数值。
+- `t2_results.json`：本机重跑得到的关键实测数值；为便于阅读，GitHub版本省略较长的曲线采样序列，完整曲线由代码重跑生成。
 - `requirements.txt`：本次运行使用的精确依赖版本。
 - `REPORT.md`：报告摘要、关键结果表和真实参考文献。
 
